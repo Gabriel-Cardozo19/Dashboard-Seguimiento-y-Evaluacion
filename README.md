@@ -1,7 +1,3 @@
-<div align="center">
-
-![Seguimiento Institucional](assets/portada.svg)
-
 # Dashboard de Seguimiento Institucional
 
 ### De hojas de cálculo a información para la toma de decisiones
