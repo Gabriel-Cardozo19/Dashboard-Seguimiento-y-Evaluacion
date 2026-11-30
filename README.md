@@ -38,6 +38,10 @@ El caso de uso es el seguimiento del Convenio DAFP–ESAP 357-2026. Esta edició
 - Conservación de varias filas de contratistas para un mismo producto, incluidas cesiones.
 - Funcionamiento autónomo: estilos, lógica, cartografía y descompresión están incorporados en `index.html`.
 
+## Vista del dashboard
+
+![Vista general del dashboard](Screenshot 2026-11-30 122546.png)
+
 ## Uso rápido
 
 1. Descarga el repositorio con **Code → Download ZIP** y descomprímelo.
