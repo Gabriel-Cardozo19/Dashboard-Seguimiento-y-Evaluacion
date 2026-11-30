@@ -52,22 +52,6 @@ El caso de uso es el seguimiento del Convenio DAFP–ESAP 357-2026. Esta edició
 
 No requiere Node.js, instalación de paquetes ni servidor para esta edición estática. Algunas APIs del navegador pueden tener restricciones al abrir archivos locales; GitHub Pages ofrece un origen HTTPS para el uso publicado.
 
-## Estructura esperada del Excel
-
-### Seguimiento técnico
-
-El lector reconoce las hojas técnicas de Desarrollo Organizacional, Empleo Público, Gestión del Conocimiento, Gestión y Desempeño Institucional, Participación y Transparencia, OTIC y Subdirección; también admite sus abreviaturas configuradas.
-
-Las hojas complementarias son `RESUMEN`, `HISTORICO X ACTIVIDADES` y `Estrategia_ Territorial`, con sus variantes reconocidas por el lector. Deben conservarse los encabezados y relaciones de la plantilla original.
-
-### Seguimiento presupuestal
-
-Se reconocen las hojas `Primer Corte` y `Ejecución Recurso Incorporado`.
-
-Entre los campos utilizados están ID de producto, contratista, direcciones, valor, compromiso, modificaciones, pagos y `FECHA DE TERMINACIÓN`. El archivo puede contener varias filas para un mismo producto. Modificaciones negativas se interpretan como liberaciones y positivas como adiciones.
-
-No se distribuyen Excel reales ni una plantilla de ejemplo en este repositorio. Una demostración pública con datos debe utilizar información sintética o expresamente autorizada.
-
 ## Privacidad y forma de compartir
 
 | Acción | Resultado |
@@ -80,19 +64,6 @@ No se distribuyen Excel reales ni una plantilla de ejemplo en este repositorio. 
 
 El guardado local no se sincroniza entre equipos. Borrar datos del navegador, usar modo privado o cambiar de dominio puede impedir recuperar la sesión.
 
-La integración OneDrive no implementa inicio de sesión Microsoft ni elimina restricciones de acceso. No publiques vínculos institucionales ni credenciales en el repositorio.
-
-## Publicación en GitHub Pages
-
-Esta carpeta es una exportación estática del dashboard, no el proyecto contenedor Vinext utilizado para su publicación original.
-
-1. Sube los archivos a un repositorio nuevo.
-2. Configura **Settings → Pages → Deploy from a branch**.
-3. Selecciona la rama `main` y la carpeta `/(root)`.
-4. Guarda y consulta la URL indicada por GitHub.
-
-Consulta [la guía completa](GUIA_PUBLICACION.md) para preparar el repositorio, personalizar su presentación y publicar sin exponer datos.
-
 ## Alcance y limitaciones
 
 - Las cifras dependen de la calidad, estructura y actualización de los archivos cargados.
@@ -100,7 +71,6 @@ Consulta [la guía completa](GUIA_PUBLICACION.md) para preparar el repositorio, 
 - La vigencia de los contratos se calcula frente a la fecha del dispositivo; no es un estado contractual certificado por SECOP II.
 - La ejecución mensual incluye pagos y una línea de porcentaje **acumulado** sobre la base ajustada.
 - La cartografía y los marcadores son una referencia analítica, no georreferenciación de precisión.
-- Una URL pública o un HTML con datos incorporados no incorpora control de acceso por sí mismo.
 - No se ha incluido una batería automatizada de pruebas en esta exportación. Valida los totales y filtros con tus archivos antes de cada entrega.
 
 ## Desarrollo y contribuciones
