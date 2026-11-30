@@ -1,0 +1,31 @@
+# Datos operativos y exportaciones: no publicar por defecto.
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.tsv
+*.zip
+*.pdf
+*.docx
+dashboard_seguimiento_con_datos_*.html
+data/
+uploads/
+exports/
+
+# Credenciales y configuración local.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Archivos temporales y dependencias.
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
