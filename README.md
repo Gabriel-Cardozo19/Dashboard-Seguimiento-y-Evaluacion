@@ -40,7 +40,20 @@ El caso de uso es el seguimiento del Convenio DAFP–ESAP 357-2026. Esta edició
 
 ## Vista del dashboard
 
-![Vista general del dashboard](Screenshot 2026-11-30 122546.png)
+![Encabezado del Dashboard que calcula el tiempo de vigencia del convenio](<assets/Screenshot 2026-11-30 124845.png>)
+
+![Vista del dashboard 2](<assets/Screenshot 2026-11-30 122546.png>)
+
+![Vista del dashboard 3](<assets/Screenshot 2026-11-30 122644.png>)
+
+![Vista del dashboard 7](<assets/Screenshot 2026-11-30 122830.png>)
+
+![Vista del dashboard 6](<assets/Screenshot 2026-11-30 122810.png>)
+
+![Vista del dashboard 5](<assets/Screenshot 2026-11-30 122752.png>)
+
+![Vista del dashboard 4](<assets/Screenshot 2026-11-30 122709.png>)
+
 
 ## Uso rápido
 
